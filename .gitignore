@@ -1,0 +1,5 @@
+*.pt
+*.safetensors
+model2_artifacts/checkpoints_50k/
+AraSum-main/AbsArSumCorpus_DW_article tab lead.csv
+model2_artifacts/splits/train.csv

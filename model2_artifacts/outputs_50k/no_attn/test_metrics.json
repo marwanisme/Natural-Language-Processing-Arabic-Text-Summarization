@@ -1,0 +1,16 @@
+{
+  "variant": "no_attn",
+  "n": 4935,
+  "decode": "beam",
+  "beam_size": 4,
+  "rouge1": 12.98,
+  "rouge2": 1.31,
+  "rougeL": 10.09,
+  "rouge1_raw": 0.09,
+  "rouge2_raw": 0.0,
+  "rougeL_raw": 0.09,
+  "bleu": 0.81,
+  "wer": 103.6,
+  "token_accuracy": 0.93,
+  "decode_minutes": 4.9
+}

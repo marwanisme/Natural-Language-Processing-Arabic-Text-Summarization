@@ -1,0 +1,16 @@
+{
+  "variant": "unidir",
+  "n": 4935,
+  "decode": "beam",
+  "beam_size": 4,
+  "rouge1": 20.36,
+  "rouge2": 5.06,
+  "rougeL": 15.24,
+  "rouge1_raw": 0.58,
+  "rouge2_raw": 0.0,
+  "rougeL_raw": 0.58,
+  "bleu": 2.75,
+  "wer": 100.32,
+  "token_accuracy": 1.83,
+  "decode_minutes": 6.04
+}

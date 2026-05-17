@@ -1,0 +1,18 @@
+# Install PyTorch separately first (CUDA wheels):
+#   pip install --index-url https://download.pytorch.org/whl/cu128 torch torchvision torchaudio
+# Then:
+#   pip install -r requirements.txt
+
+transformers>=4.45
+sentencepiece>=0.2
+scikit-learn>=1.4
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+tqdm>=4.66
+rouge-score>=0.1.2
+sacrebleu>=2.4
+jiwer>=3.0
+accelerate>=0.30
+ipykernel
+jupyterlab

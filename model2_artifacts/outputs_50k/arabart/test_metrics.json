@@ -1,0 +1,16 @@
+{
+  "variant": "arabart",
+  "n": 4935,
+  "decode": "beam",
+  "beam_size": 4,
+  "rouge1": 33.25,
+  "rouge2": 13.86,
+  "rougeL": 25.21,
+  "rouge1_raw": 5.42,
+  "rouge2_raw": 0.37,
+  "rougeL_raw": 5.38,
+  "bleu": 9.27,
+  "wer": 93.45,
+  "token_accuracy": 3.92,
+  "decode_minutes": 4.13
+}
